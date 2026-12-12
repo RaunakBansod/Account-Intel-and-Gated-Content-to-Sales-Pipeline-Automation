@@ -183,8 +183,8 @@ account-intel-pipeline/
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/<your-username>/account-intel-pipeline.git
-cd account-intel-pipeline
+git clone https://github.com/RaunakBansod/Account-Intel-and-Gated-Content-to-Sales-Pipeline-Automation.git
+cd Account-Intel-and-Gated-Content-to-Sales-Pipeline-Automation
 
 
 ```
