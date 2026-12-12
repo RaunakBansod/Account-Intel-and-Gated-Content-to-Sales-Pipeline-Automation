@@ -4,27 +4,27 @@ An end-to-end **Content-to-Revenue** automation system that connects self-hosted
 
 ## Table of Contents
 
-* [Overview](https://www.google.com/search?q=%23overview)
+* [Overview](#overview)
 
-* [System Architecture](https://www.google.com/search?q=%23system-architecture)
+* [System Architecture](#system-architecture)
 
-* [End-to-End Workflow](https://www.google.com/search?q=%23end-to-end-workflow)
+* [End-to-End Workflow](#end-to-end-workflow)
 
-* [Repository Structure](https://www.google.com/search?q=%23repository-structure)
+* [Repository Structure](#repository-structure)
 
-* [Tech Stack](https://www.google.com/search?q=%23tech-stack)
+* [Tech Stack](#tech-stack)
 
-* [Quick Start & Setup](https://www.google.com/search?q=%23quick-start--setup)
+* [Quick Start & Setup](#quick-start--setup)
 
-* [8-Question Account Intel & ICP Logic](https://www.google.com/search?q=%238-question-account-intel--icp-logic)
+* [8-Question Account Intel & ICP Logic](#8-question-account-intel--icp-logic)
 
-* [Living Account Brief & Re-Entry Loop](https://www.google.com/search?q=%23living-account-brief--re-entry-loop)
+* [Living Account Brief & Re-Entry Loop](#living-account-brief--re-entry-loop)
 
-* [Environment Variables](https://www.google.com/search?q=%23environment-variables)
+* [Environment Variables](#environment-variables)
 
-* [Testing Locally](https://www.google.com/search?q=%23testing-locally)
+* [Testing Locally](#testing-locally)
 
-* [License](https://www.google.com/search?q=%23license)
+* [License](#license)
 
 ## Overview
 
@@ -297,4 +297,4 @@ chmod +x scripts/test_webhook.sh
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
