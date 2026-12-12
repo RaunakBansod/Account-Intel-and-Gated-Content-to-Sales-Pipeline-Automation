@@ -1,152 +1,119 @@
-<svg viewBox="0 0 680 484" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 920 560" xmlns="http://www.w3.org/2000/svg">
   <style>
-    text { font-family: 'Google Sans Flex', 'Google Sans', sans-serif; font-weight: 400; stroke: none; }
-    .t-l1 { font-size: 13px; fill: #0f172a; }
-    .t-l4 { font-size: 12px; fill: #475569; }
-    .node-step, .edge-pill { fill: #f1f5f9; stroke: none; }
-    .node-focal { fill: #dcf1ff; stroke: #3186ff; stroke-width: 1.25; }
-    .node-store { fill: #e2e8f0; stroke: #64748b; stroke-width: 1; }
-    .edge-seg, .edge-arrow, .caret { fill: none; stroke: #0f172a; stroke-width: 1.3; stroke-linecap: round; }
-    .edge-seg, .edge-arrow { stroke-dasharray: 0 4; }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 500; stroke: none; }
+    .t-l1 { font-size: 14px; fill: #0f172a; font-weight: 600; }
+    .t-l4 { font-size: 12px; fill: #475569; font-weight: 400; }
+    .node-step { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; }
+    .node-focal { fill: #eff6ff; stroke: #3b82f6; stroke-width: 1.5; }
+    .node-store { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.2; }
+    .edge-pill { fill: #e2e8f0; stroke: none; }
+    .edge-seg, .edge-arrow, .caret { fill: none; stroke: #334155; stroke-width: 1.5; stroke-linecap: round; }
+    .edge-seg, .edge-arrow { stroke-dasharray: 2 4; }
     .edge-arrow { marker-end: url(#lumi-caret); }
-    .ico { fill: none; stroke: #0f172a; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-    .ico-acc { fill: none; stroke: #3186ff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-    .ico-dot { fill: #3186ff; stroke: none; }
+    .ico { fill: none; stroke: #334155; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .ico-acc { fill: none; stroke: #2563eb; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .ico-dot { fill: #2563eb; stroke: none; }
   </style>
   <defs>
     <marker id="lumi-caret" viewBox="0 0 10 10" refX="7.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto">
-      <path class="caret" d="M 3 1.2 L 7.5 5 L 3 8.8" fill="none" stroke-linejoin="round"/>
+      <path class="caret" d="M 3 1.5 L 7.5 5 L 3 8.5" fill="none" stroke-linejoin="round"/>
     </marker>
   </defs>
-
-  <rect class="node-step" x="16" y="14" width="144" height="68" rx="24"/>
-  <rect class="node-focal" x="194" y="14" width="144" height="68" rx="24"/>
-  <rect class="node-store" x="424" y="14" width="236" height="68" rx="24"/>
-
-  <rect class="node-store" x="194" y="134" width="128" height="64" rx="24"/>
-  <rect class="node-focal" x="344" y="134" width="140" height="64" rx="24"/>
-  <rect class="node-step" x="504" y="134" width="156" height="64" rx="24"/>
-
-  <rect class="node-step" x="16" y="246" width="172" height="64" rx="24"/>
-  <rect class="node-focal" x="220" y="246" width="198" height="64" rx="24"/>
-  <rect class="node-step" x="504" y="246" width="156" height="64" rx="24"/>
-
-  <rect class="node-store" x="16" y="360" width="182" height="64" rx="24"/>
-  <rect class="node-focal" x="234" y="360" width="174" height="64" rx="24"/>
-  <rect class="node-step" x="444" y="360" width="216" height="64" rx="24"/>
-
-  <line class="edge-arrow" x1="164" y1="48" x2="188" y2="48"/>
-  <line class="edge-seg" x1="342" y1="48" x2="348" y2="48"/>
-  <rect class="edge-pill" data-role="edge-pill" x="354" y="38" width="46" height="20" rx="10"/>
-  <line class="edge-arrow" x1="406" y1="48" x2="418" y2="48"/>
-
-  <line class="edge-seg" x1="258" y1="86" x2="258" y2="90"/>
-  <rect class="edge-pill" data-role="edge-pill" x="224" y="94" width="68" height="20" rx="10"/>
-  <line class="edge-arrow" x1="258" y1="118" x2="258" y2="128"/>
-
-  <line class="edge-arrow" x1="450" y1="86" x2="450" y2="128"/>
-  <line class="edge-arrow" x1="582" y1="86" x2="582" y2="128"/>
-  <line class="edge-arrow" x1="582" y1="202" x2="582" y2="240"/>
-
-  <path class="edge-arrow" d="M 414 202 L 414 212 Q 414 222 402 222 L 114 222 Q 102 222 102 232 L 102 240"/>
-  <line class="edge-arrow" x1="192" y1="278" x2="214" y2="278"/>
-  <path class="edge-arrow" d="M 368 314 L 368 326 Q 368 336 380 336 L 540 336 Q 552 336 552 346 L 552 354"/>
-
-  <line class="edge-arrow" x1="438" y1="392" x2="414" y2="392"/>
-  <line class="edge-arrow" x1="319" y1="354" x2="319" y2="316"/>
-  <line class="edge-arrow" x1="228" y1="392" x2="204" y2="392"/>
-
-  <path class="edge-seg" d="M 107 428 L 107 446 Q 107 458 119 458 L 128 458"/>
-  <rect class="edge-pill" data-role="edge-pill" x="134" y="448" width="70" height="20" rx="10"/>
-  <path class="edge-arrow" d="M 204 446 L 204 304 Q 204 294 212 294 L 214 294"/>
-
-  <rect class="ico" x="28" y="36" width="18" height="22" rx="3"/>
-  <line class="ico" x1="33" y1="43" x2="41" y2="43"/>
-  <line class="ico" x1="33" y1="49" x2="41" y2="49"/>
-
-  <path class="ico-acc" d="M 214 36 L 222 40 V 48 C 222 53 218 56 214 58 C 210 56 206 53 206 48 V 40 Z"/>
-  <path class="ico-acc" d="M 210 47 L 213 50 L 218 44"/>
-
-  <circle class="ico-acc" cx="450" cy="48" r="5"/>
-  <circle class="ico-dot" cx="450" cy="36" r="2.5"/>
-  <circle class="ico-dot" cx="460" cy="54" r="2.5"/>
-  <circle class="ico-dot" cx="440" cy="54" r="2.5"/>
-  <line class="ico-acc" x1="450" y1="38" x2="450" y2="43"/>
-  <line class="ico-acc" x1="454" y1="51" x2="458" y2="53"/>
-  <line class="ico-acc" x1="446" y1="51" x2="442" y2="53"/>
-
-  <circle class="ico" cx="212" cy="166" r="8"/>
-  <line class="ico" x1="208" y1="162" x2="216" y2="170"/>
-  <line class="ico" x1="216" y1="162" x2="208" y2="170"/>
-
-  <path class="ico-acc" d="M 362 155 L 364.5 162 L 371 164.5 L 364.5 167 L 362 174 L 359.5 167 L 353 164.5 L 359.5 162 Z"/>
-
-  <circle class="ico-acc" cx="520" cy="166" r="3.5"/>
-  <circle class="ico-acc" cx="534" cy="159" r="3.5"/>
-  <circle class="ico-acc" cx="534" cy="173" r="3.5"/>
-  <line class="ico-acc" x1="523" y1="165" x2="531" y2="160"/>
-  <line class="ico-acc" x1="523" y1="167" x2="531" y2="172"/>
-
-  <circle class="ico" cx="35" cy="272" r="3.5"/>
-  <path class="ico" d="M 29 284 C 29 279 41 279 41 284"/>
-  <circle class="ico" cx="46" cy="274" r="2.8"/>
-  <path class="ico" d="M 42 284 C 42 280 50 280 50 284"/>
-
-  <rect class="ico-acc" x="234" y="267" width="18" height="22" rx="3"/>
-  <line class="ico-acc" x1="239" y1="274" x2="247" y2="274"/>
-  <line class="ico-acc" x1="239" y1="280" x2="247" y2="280"/>
-
-  <rect class="ico" x="516" y="270" width="18" height="14" rx="2"/>
-  <path class="ico" d="M 516 271 L 525 278 L 534 271"/>
-
-  <path class="ico" d="M 28 382 H 44 L 38 391 V 400 L 34 398 V 391 Z"/>
-
-  <line class="ico-acc" x1="248" y1="388" x2="248" y2="396"/>
-  <line class="ico-acc" x1="253" y1="383" x2="253" y2="401"/>
-  <line class="ico-acc" x1="258" y1="386" x2="258" y2="398"/>
-
-  <line class="ico-acc" x1="460" y1="388" x2="472" y2="388"/>
-  <line class="ico-acc" x1="460" y1="396" x2="472" y2="396"/>
-  <line class="ico-acc" x1="463" y1="384" x2="463" y2="400"/>
-  <line class="ico-acc" x1="469" y1="384" x2="469" y2="400"/>
-
-  <text class="t-l4" x="377" y="48" text-anchor="middle" dominant-baseline="central">Valid</text>
-  <text class="t-l4" x="258" y="104" text-anchor="middle" dominant-baseline="central">Personal</text>
-  <text class="t-l4" x="169" y="458" text-anchor="middle" dominant-baseline="central">Re-entry</text>
-
-  <text class="t-l1" x="98" y="39" text-anchor="middle" dominant-baseline="central">Gated Asset</text>
-  <text class="t-l4" x="98" y="57" text-anchor="middle" dominant-baseline="central">Blog · Case · Ebook</text>
-
-  <text class="t-l1" x="278" y="39" text-anchor="middle" dominant-baseline="central">Email Gate</text>
-  <text class="t-l4" x="278" y="57" text-anchor="middle" dominant-baseline="central">Blocks personal</text>
-
-  <text class="t-l1" x="556" y="39" text-anchor="middle" dominant-baseline="central">HubSpot CRM</text>
-  <text class="t-l4" x="556" y="57" text-anchor="middle" dominant-baseline="central">Lead stored + webhook signal</text>
-
-  <text class="t-l1" x="270" y="157" text-anchor="middle" dominant-baseline="central">Blocked</text>
-  <text class="t-l4" x="270" y="175" text-anchor="middle" dominant-baseline="central">No PDF · No CRM</text>
-
-  <text class="t-l1" x="424" y="157" text-anchor="middle" dominant-baseline="central">Account Intel</text>
-  <text class="t-l4" x="424" y="175" text-anchor="middle" dominant-baseline="central">8 checks · Report</text>
-
-  <text class="t-l1" x="596" y="157" text-anchor="middle" dominant-baseline="central">n8n Workflow</text>
-  <text class="t-l4" x="596" y="175" text-anchor="middle" dominant-baseline="central">Triggers PDF mail</text>
-
-  <text class="t-l1" x="114" y="269" text-anchor="middle" dominant-baseline="central">Enrich + Thread</text>
-  <text class="t-l4" x="114" y="287" text-anchor="middle" dominant-baseline="central">Revenue · Portal · Peers</text>
-
-  <text class="t-l1" x="330" y="269" text-anchor="middle" dominant-baseline="central">Living Account Brief</text>
-  <text class="t-l4" x="330" y="287" text-anchor="middle" dominant-baseline="central">Pitch + discovery Qs</text>
-
-  <text class="t-l1" x="594" y="269" text-anchor="middle" dominant-baseline="central">PDF Delivered</text>
-  <text class="t-l4" x="594" y="287" text-anchor="middle" dominant-baseline="central">Sent to work email</text>
-
-  <text class="t-l1" x="118" y="383" text-anchor="middle" dominant-baseline="central">Pipeline / Nurture</text>
-  <text class="t-l4" x="118" y="401" text-anchor="middle" dominant-baseline="central">Keeps loss &amp; req context</text>
-
-  <text class="t-l1" x="332" y="383" text-anchor="middle" dominant-baseline="central">Transcript Loop</text>
-  <text class="t-l4" x="332" y="401" text-anchor="middle" dominant-baseline="central">Updates every meet</text>
-
-  <text class="t-l1" x="564" y="383" text-anchor="middle" dominant-baseline="central">SDR &amp; AE · 1st Meet</text>
-  <text class="t-l4" x="564" y="401" text-anchor="middle" dominant-baseline="central">Slack alert · Books call</text>
+  <rect width="920" height="560" rx="16" fill="#ffffff"/>
+  <rect class="node-step" x="28" y="28" width="200" height="76" rx="20"/>
+  <rect class="node-focal" x="276" y="28" width="212" height="76" rx="20"/>
+  <rect class="node-store" x="600" y="28" width="292" height="76" rx="20"/>
+  <rect class="node-store" x="276" y="176" width="212" height="76" rx="20"/>
+  <rect class="node-focal" x="520" y="176" width="184" height="76" rx="20"/>
+  <rect class="node-step" x="724" y="176" width="168" height="76" rx="20"/>
+  <rect class="node-step" x="28" y="304" width="228" height="76" rx="20"/>
+  <rect class="node-focal" x="304" y="304" width="264" height="76" rx="20"/>
+  <rect class="node-step" x="724" y="304" width="168" height="76" rx="20"/>
+  <rect class="node-store" x="28" y="432" width="228" height="76" rx="20"/>
+  <rect class="node-focal" x="316" y="432" width="240" height="76" rx="20"/>
+  <rect class="node-step" x="616" y="432" width="276" height="76" rx="20"/>
+  <line class="edge-arrow" x1="234" y1="66" x2="270" y2="66"/>
+  <line class="edge-seg" x1="494" y1="66" x2="508" y2="66"/>
+  <rect class="edge-pill" x="514" y="54" width="60" height="24" rx="12"/>
+  <line class="edge-arrow" x1="580" y1="66" x2="594" y2="66"/>
+  <line class="edge-seg" x1="382" y1="110" x2="382" y2="120"/>
+  <rect class="edge-pill" x="342" y="126" width="80" height="24" rx="12"/>
+  <line class="edge-arrow" x1="382" y1="156" x2="382" y2="170"/>
+  <line class="edge-arrow" x1="632" y1="110" x2="632" y2="170"/>
+  <line class="edge-arrow" x1="808" y1="110" x2="808" y2="170"/>
+  <line class="edge-arrow" x1="808" y1="258" x2="808" y2="298"/>
+  <path class="edge-arrow" d="M 612 258 L 612 268 Q 612 278 600 278 L 154 278 Q 142 278 142 288 L 142 298"/>
+  <line class="edge-arrow" x1="262" y1="342" x2="298" y2="342"/>
+  <path class="edge-arrow" d="M 496 386 L 496 396 Q 496 406 508 406 L 742 406 Q 754 406 754 416 L 754 426"/>
+  <line class="edge-arrow" x1="610" y1="470" x2="562" y2="470"/>
+  <line class="edge-arrow" x1="436" y1="426" x2="436" y2="386"/>
+  <line class="edge-arrow" x1="310" y1="470" x2="262" y2="470"/>
+  <path class="edge-seg" d="M 142 514 L 142 526 Q 142 536 154 536 L 178 536"/>
+  <rect class="edge-pill" x="184" y="524" width="76" height="24" rx="12"/>
+  <path class="edge-arrow" d="M 266 536 L 270 536 Q 280 536 280 524 L 280 370 Q 280 360 290 360 L 298 360"/>
+  <rect class="ico" x="48" y="54" width="18" height="24" rx="3"/>
+  <line class="ico" x1="53" y1="62" x2="61" y2="62"/>
+  <line class="ico" x1="53" y1="68" x2="61" y2="68"/>
+  <path class="ico-acc" d="M 304 54 L 313 58 V 66 C 313 72 308 75 304 77 C 300 75 295 72 295 66 V 58 Z"/>
+  <path class="ico-acc" d="M 300 65 L 303 68 L 308 62"/>
+  <circle class="ico-acc" cx="634" cy="66" r="5.5"/>
+  <circle class="ico-dot" cx="634" cy="53" r="2.8"/>
+  <circle class="ico-dot" cx="645" cy="72" r="2.8"/>
+  <circle class="ico-dot" cx="623" cy="72" r="2.8"/>
+  <line class="ico-acc" x1="634" y1="56" x2="634" y2="60.5"/>
+  <line class="ico-acc" x1="639" y1="69" x2="643" y2="71"/>
+  <line class="ico-acc" x1="629" y1="69" x2="625" y2="71"/>
+  <circle class="ico" cx="304" cy="214" r="9"/>
+  <line class="ico" x1="300" y1="210" x2="308" y2="218"/>
+  <line class="ico" x1="308" y1="210" x2="300" y2="218"/>
+  <path class="ico-acc" d="M 546 203 L 549 211 L 557 214 L 549 217 L 546 225 L 543 217 L 535 214 L 543 211 Z"/>
+  <circle class="ico-acc" cx="744" cy="214" r="4"/>
+  <circle class="ico-acc" cx="758" cy="206" r="4"/>
+  <circle class="ico-acc" cx="758" cy="222" r="4"/>
+  <line class="ico-acc" x1="748" y1="212" x2="754" y2="208"/>
+  <line class="ico-acc" x1="748" y1="216" x2="754" y2="220"/>
+  <circle class="ico" cx="54" cy="336" r="4"/>
+  <path class="ico" d="M 47 349 C 47 343 61 343 61 349"/>
+  <circle class="ico" cx="66" cy="338" r="3"/>
+  <path class="ico" d="M 61 349 C 61 345 71 345 71 349"/>
+  <rect class="ico-acc" x="326" y="330" width="18" height="24" rx="3"/>
+  <line class="ico-acc" x1="331" y1="338" x2="339" y2="338"/>
+  <line class="ico-acc" x1="331" y1="344" x2="339" y2="344"/>
+  <rect class="ico" x="742" y="334" width="20" height="16" rx="2"/>
+  <path class="ico" d="M 742 335 L 752 343 L 762 335"/>
+  <path class="ico" d="M 46 460 H 64 L 57 470 V 480 L 53 478 V 470 Z"/>
+  <line class="ico-acc" x1="336" y1="466" x2="336" y2="474"/>
+  <line class="ico-acc" x1="342" y1="460" x2="342" y2="480"/>
+  <line class="ico-acc" x1="348" y1="464" x2="348" y2="476"/>
+  <line class="ico-acc" x1="636" y1="466" x2="650" y2="466"/>
+  <line class="ico-acc" x1="636" y1="474" x2="650" y2="474"/>
+  <line class="ico-acc" x1="640" y1="461" x2="640" y2="479"/>
+  <line class="ico-acc" x1="646" y1="461" x2="646" y2="479"/>
+  <text class="t-l4" x="544" y="66" text-anchor="middle" dominant-baseline="central">Valid</text>
+  <text class="t-l4" x="382" y="138" text-anchor="middle" dominant-baseline="central">Personal</text>
+  <text class="t-l4" x="222" y="536" text-anchor="middle" dominant-baseline="central">Re-entry</text>
+  <text class="t-l1" x="144" y="56" text-anchor="middle" dominant-baseline="central">Gated Asset</text>
+  <text class="t-l4" x="144" y="76" text-anchor="middle" dominant-baseline="central">Blog · Case · Ebook</text>
+  <text class="t-l1" x="398" y="56" text-anchor="middle" dominant-baseline="central">Email Gate</text>
+  <text class="t-l4" x="398" y="76" text-anchor="middle" dominant-baseline="central">Blocks personal emails</text>
+  <text class="t-l1" x="766" y="56" text-anchor="middle" dominant-baseline="central">HubSpot CRM</text>
+  <text class="t-l4" x="766" y="76" text-anchor="middle" dominant-baseline="central">Lead stored + webhook signal</text>
+  <text class="t-l1" x="398" y="204" text-anchor="middle" dominant-baseline="central">Blocked</text>
+  <text class="t-l4" x="398" y="224" text-anchor="middle" dominant-baseline="central">No PDF · No CRM</text>
+  <text class="t-l1" x="626" y="204" text-anchor="middle" dominant-baseline="central">Account Intel</text>
+  <text class="t-l4" x="626" y="224" text-anchor="middle" dominant-baseline="central">8 checks · Ann. report</text>
+  <text class="t-l1" x="822" y="204" text-anchor="middle" dominant-baseline="central">n8n Workflow</text>
+  <text class="t-l4" x="822" y="224" text-anchor="middle" dominant-baseline="central">Triggers PDF mail</text>
+  <text class="t-l1" x="160" y="332" text-anchor="middle" dominant-baseline="central">Enrich + Thread</text>
+  <text class="t-l4" x="160" y="352" text-anchor="middle" dominant-baseline="central">Revenue · Portal · Peers</text>
+  <text class="t-l1" x="454" y="332" text-anchor="middle" dominant-baseline="central">Living Account Brief</text>
+  <text class="t-l4" x="454" y="352" text-anchor="middle" dominant-baseline="central">Conversion pitch + questions</text>
+  <text class="t-l1" x="822" y="332" text-anchor="middle" dominant-baseline="central">PDF Delivered</text>
+  <text class="t-l4" x="822" y="352" text-anchor="middle" dominant-baseline="central">Sent to work email</text>
+  <text class="t-l1" x="158" y="460" text-anchor="middle" dominant-baseline="central">Pipeline / Nurture</text>
+  <text class="t-l4" x="158" y="480" text-anchor="middle" dominant-baseline="central">Keeps loss &amp; req context</text>
+  <text class="t-l1" x="452" y="460" text-anchor="middle" dominant-baseline="central">Transcript Loop</text>
+  <text class="t-l4" x="452" y="480" text-anchor="middle" dominant-baseline="central">Updates every meeting</text>
+  <text class="t-l1" x="768" y="460" text-anchor="middle" dominant-baseline="central">SDR &amp; AE · 1st Meet</text>
+  <text class="t-l4" x="768" y="480" text-anchor="middle" dominant-baseline="central">Slack alert · Books call</text>
 </svg>
