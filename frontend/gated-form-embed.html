@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gated Ebook / Case Study Download</title>
+  <style>
+    .gated-card {
+      max-width: 540px;
+      margin: 2rem auto;
+      padding: 2rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #ffffff;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    .gated-card h2 { margin-top: 0; color: #0f172a; font-size: 1.35rem; }
+    .gated-card p { color: #475569; line-height: 1.5; }
+    .gated-error {
+      display: none;
+      margin-bottom: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+      font-size: 0.9rem;
+    }
+    .gated-success {
+      display: none;
+      padding: 1rem;
+      border-radius: 8px;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+    }
+  </style>
+</head>
+<body>
+  <section class="gated-card">
+    <h2>Unlock the Full Detailed PDF</h2>
+    <p>Enter your <strong>work email</strong> below to receive the full detailed PDF directly in your inbox.</p>
+
+    <div id="gated-error-banner" class="gated-error">
+      Please enter a valid corporate work email address. Personal emails (Gmail, Yahoo, Outlook) are not supported.
+    </div>
+
+    <div id="hubspot-gated-form"></div>
+
+    <div id="gated-success-banner" class="gated-success">
+      <strong>Verified!</strong> Your detailed PDF is on its way to your work inbox.
+    </div>
+  </section>
+
+  <script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/embed/v2.js"></script>
+  <script>
+    const BLOCKED_PERSONAL_DOMAINS = new Set([
+      "gmail.com", "yahoo.com", "hotmail.com", "outlook.com",
+      "icloud.com", "protonmail.com", "aol.com", "live.com"
+    ]);
+
+    function isCorporateEmail(email) {
+      if (!email || !email.includes("@")) return false;
+      const domain = email.split("@")[1].trim().toLowerCase();
+      return domain.includes(".") && !BLOCKED_PERSONAL_DOMAINS.has(domain);
+    }
+
+    hbspt.forms.create({
+      region: "na1",
+      portalId: "[HUBSPOT_PORTAL_ID]",
+      formId: "[HUBSPOT_FORM_ID]",
+      target: "#hubspot-gated-form",
+      onFormSubmit: function ($form) {
+        const emailInput = $form.find('input[name="email"]').val();
+        const errBanner = document.getElementById("gated-error-banner");
+        if (!isCorporateEmail(emailInput)) {
+          errBanner.style.display = "block";
+          return false; // Block before HubSpot CRM creation & PDF delivery
+        }
+        errBanner.style.display = "none";
+      },
+      onFormSubmitted: function () {
+        document.getElementById("hubspot-gated-form").style.display = "none";
+        document.getElementById("gated-success-banner").style.display = "block";
+      }
+    });
+  </script>
+</body>
+</html>

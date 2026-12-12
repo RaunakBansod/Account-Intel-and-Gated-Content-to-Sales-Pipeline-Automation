@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Generated Briefs & Logs
+data/briefs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

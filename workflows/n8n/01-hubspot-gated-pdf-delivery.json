@@ -1,0 +1,78 @@
+{
+  "name": "01 - HubSpot Validated Lead -> PDF Delivery & Account Intel",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "hubspot-gated-lead",
+        "responseMode": "onReceived"
+      },
+      "name": "HubSpot Validated Lead Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{$env.SMTP_FROM_EMAIL}}",
+        "toEmail": "={{$json.email}}",
+        "subject": "Your Requested PDF: {{$json.asset_slug}}",
+        "text": "Hi {{$json.first_name}},\n\nThanks for reading! Here is your full detailed PDF link:\nhttps://yourdomain.com/assets/{{$json.asset_slug}}.pdf\n\nBest,\nTeam"
+      },
+      "name": "Send Gated PDF Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2,
+      "position": [
+        540,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/v1/analyze",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "x-api-key",
+              "value": "={{$env.ACCOUNT_INTEL_API_KEY}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{$json}}"
+      },
+      "name": "Trigger Account Intel GTM System",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        540,
+        420
+      ]
+    }
+  ],
+  "connections": {
+    "HubSpot Validated Lead Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send Gated PDF Email",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Trigger Account Intel GTM System",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false
+}

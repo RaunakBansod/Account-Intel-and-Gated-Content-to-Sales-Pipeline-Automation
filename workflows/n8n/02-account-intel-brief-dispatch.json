@@ -1,0 +1,49 @@
+{
+  "name": "02 - SDR & AE Account Intel Dispatch",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "dispatch-account-brief",
+        "responseMode": "onReceived"
+      },
+      "name": "Brief Ready Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.SLACK_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"text\": \"*Account Intel Ready* | *\" + $json.company.name + \"* (`\" + $json.icp.tier + \"` - \" + $json.icp.score + \"/100)\\n*Current System:* \" + $json.company.procurement_portal + \"\\n*Re-entry:* \" + $json.is_reentry + \"\\n\\n\" + $json.brief_markdown}"
+      },
+      "name": "Notify Assigned SDR & AE on Slack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Brief Ready Webhook": {
+      "main": [
+        [
+          {
+            "node": "Notify Assigned SDR & AE on Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false
+}
